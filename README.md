@@ -28,4 +28,4 @@ This MVP uses the [visual identity proposal](https://github.com/plu-nz/.github/p
 
 Product names are decided individually. Keep portfolio cards limited to products with a live app or preview, and state their availability accurately.
 
-The [source index](src/README.md) describes the UI and routing. The [public assets index](public/README.md) covers the logo and PWA icons. Shared context lives in [plu-nz/.github](https://github.com/plu-nz/.github).
+The [source index](src/README.md) describes the UI and routing. The [public assets index](public/README.md) covers the logo and PWA icons, and the [workflow index](.github/workflows/README.md) covers CI. Shared context lives in [plu-nz/.github](https://github.com/plu-nz/.github).
